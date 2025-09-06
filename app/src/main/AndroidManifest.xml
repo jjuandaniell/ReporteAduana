@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.juanydilena">
+
+    <!-- ...existing code... (permisos, uses-sdk definidos por Gradle, etc.) ...existing code... -->
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.JuanyDilena">
+
+        <!-- Declaración de MainActivity (launcher) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Actividades internas de la app -->
+        <activity
+            android:name=".ui.FormActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.ListActivity"
+            android:exported="false" />
+
+        <!-- ...existing code... otros services/receivers si los hay ...existing code... -->
+
+    </application>
+
+</manifest>
